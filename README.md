@@ -1,2 +1,2 @@
 # Demo
-Demo is Github class basics
+Demo is Github class basics.
